@@ -1,0 +1,106 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- HERO SECTION -->
+<div class="container text-center mt-5">
+
+    <h1 class="display-4 fw-bold text-success">
+        🍱 Food Chain
+    </h1>
+
+    <p class="lead mt-3">
+        Connecting Donors & NGOs to Reduce Food Waste and Feed Communities
+    </p>
+
+    <hr />
+
+    <!-- ACTION BUTTONS -->
+    <div class="mt-4">
+
+        <!-- DONOR -->
+        <a asp-controller="Donor" asp-action="Register"
+           class="btn btn-success btn-lg m-2">
+            Register as Donor
+        </a>
+
+        <a asp-controller="Donor" asp-action="Login"
+           class="btn btn-outline-success btn-lg m-2">
+            Donor Login
+        </a>
+
+        <!-- NGO -->
+        <a asp-controller="NGO" asp-action="Register"
+           class="btn btn-primary btn-lg m-2">
+            NGO Register
+        </a>
+
+        <a asp-controller="NGO" asp-action="Login"
+           class="btn btn-outline-primary btn-lg m-2">
+            NGO Login
+        </a>
+
+    </div>
+</div>
+
+
+<!-- FEATURES SECTION -->
+<div class="container mt-5">
+
+    <div class="row text-center">
+
+        <div class="col-md-4">
+            <div class="card shadow p-4">
+                <h4>🍛 Donate Food</h4>
+                <p>Restaurants and individuals can donate surplus food easily.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow p-4">
+                <h4>🚚 Quick Pickup</h4>
+                <p>NGOs request and collect food through real-time tracking.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow p-4">
+                <h4>❤️ Reduce Waste</h4>
+                <p>Helping society while minimizing food wastage.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ABOUT PREVIEW -->
+<div class="container text-center mt-5">
+
+    <h2>Why Food Chain?</h2>
+
+    <p class="mt-3">
+        Food Chain is a smart food donation platform that connects
+        donors, NGOs, and administrators to ensure food reaches
+        people in need efficiently.
+    </p>
+
+    <a asp-controller="Home" asp-action="About"
+       class="btn btn-dark mt-3">
+        Learn More
+    </a>
+
+</div>
+
+
+<!-- CONTACT CTA -->
+<div class="container text-center mt-5 mb-5">
+
+    <h3>Want to Support the Mission?</h3>
+
+    <a asp-controller="Home" asp-action="Contact"
+       class="btn btn-warning btn-lg mt-3">
+        Contact Us
+    </a>
+
+</div>
